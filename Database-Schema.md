@@ -16,8 +16,9 @@
 | content     | text      | not null              |
 | userId      | int       | not null, foreign key |
 | trackId     | int       | not null, foreign key |
-`userId` references `id` from `users`
-`trackId` references `id` from `tracks`
+
+- `userId` references `id` from `users`
+- `trackId` references `id` from `tracks`
 
 ## `Tracks`
 | column name | data type | details               |
